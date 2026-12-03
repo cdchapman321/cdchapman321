@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Cass 👋
 
-<!--
-**cdchapman321/cdchapman321** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Automation | Cybersecurity | Business Solutions
 
-Here are some ideas to get you started:
+I'm the founder of **Chapman Solutions**, where I explore practical ways to help businesses improve operations through AI-powered automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm also building my cybersecurity skills through hands-on learning, network security assessments, vulnerability identification, and security documentation.
+
+### 🔧 What I'm Working On
+- AI-powered business workflows and operational automation
+- Cybersecurity fundamentals and network security
+- Vulnerability assessment and security reporting
+- Practical technology solutions for small businesses
+
+### 🎯 Career Focus
+I'm pursuing opportunities in **AI Automation, Security Operations, and Cybersecurity**, with a long-term interest in AI security.
+
+### 📂 Projects
+Selected project documentation and demonstrations coming soon.
+
+### 🤝 Let's Connect
+I'm interested in collaborating with people building useful, secure, and responsible technology.
